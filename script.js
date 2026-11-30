@@ -70,3 +70,4 @@ function restartQuiz() {
     document.getElementById('quizBox').style.display = 'block';
     document.body.classList.add('open');
     loadQuestion();
+}
